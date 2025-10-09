@@ -10,13 +10,12 @@ theme:
 watch: 
  - docs/theme
 extra_css:
- - docs/theme/styles/styles.css
+ - theme/styles/styles.css
 plugins:
   - search
   - minify:
       minify_html: true
       minify_js: true
       minify_css: true
-      remove_comments: true
       css_files:
         - theme/styles/styles.css
