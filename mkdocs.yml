@@ -1,4 +1,22 @@
 site_name: My Docs
+site_author: "Velikiy Egor"
 nav:
   - Главная: index.md
   - Инструкция: instructions.md
+
+theme:
+  name: null
+  custom_dir: docs/theme
+watch: 
+ - docs/theme
+extra_css:
+ - docs/theme/styles/styles.css
+plugins:
+  - search
+  - minify:
+      minify_html: true
+      minify_js: true
+      minify_css: true
+      remove_comments: true
+      css_files:
+        - theme/styles/styles.css
